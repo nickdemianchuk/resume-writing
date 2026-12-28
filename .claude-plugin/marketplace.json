@@ -1,0 +1,12 @@
+{
+  "name": "resume-writing",
+  "description": "Resume plugins for Claude Code agents.",
+  "owner": { "name": "nickdemianchuk", "url": "https://github.com/nickdemianchuk" },
+  "plugins": [
+    {
+      "name": "resume-writing",
+      "source": "./",
+      "description": "Reviews, rewrites and tailors resumes for software and other tech jobs, without inventing metrics or experience."
+    }
+  ]
+}
