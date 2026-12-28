@@ -1,0 +1,10 @@
+{
+  "name": "resume-writing",
+  "displayName": "Resume Writing",
+  "version": "0.1.0",
+  "description": "Reviews, rewrites and tailors resumes for software and other tech jobs, without inventing metrics or experience.",
+  "author": { "name": "nickdemianchuk", "url": "https://github.com/nickdemianchuk" },
+  "homepage": "https://github.com/nickdemianchuk/resume-writing",
+  "repository": "https://github.com/nickdemianchuk/resume-writing",
+  "keywords": ["resume", "cv", "software-engineer", "job-search", "writing"]
+}
